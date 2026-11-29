@@ -1,0 +1,13 @@
+{
+  "id": "summary",
+  "heading": "30-sec summary",
+  "bullets": [
+    "B.E. in AI and ML, Sri Krishna College of Technology, Coimbatore. Full-time from May 2027.",
+    "AI Powered Claim Assist: 39 REST APIs, a 9-stage claim workflow, XGBoost fraud scores explained by SHAP, 75 pytest tests.",
+    "AI Powered Medical Equipment Predictive Maintenance: team finalist at the Cognizant Hackathon 2026. My part was the XGBoost model and FastAPI backend.",
+    "Full Stack Intern at Aroganam Technologies, May 2026. Built the company website and wrote a module FRD.",
+    "Built a real-time credit risk system in 24 hours at the INDUSTRI AI Hackathon, IIT Madras."
+  ],
+  "resumeButton": "Download resume",
+  "closeLabel": "Close"
+}

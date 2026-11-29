@@ -1,0 +1,117 @@
+.layout {
+  display: grid;
+}
+@media (min-width: 1100px) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr) 200px;
+    column-gap: var(--space-9);
+  }
+  .rail {
+    align-self: end;
+    padding-bottom: 210px; /* sits beside the negative CGPA row */
+  }
+}
+.fig {
+  min-width: 0;
+}
+
+.svg {
+  width: 100%;
+  height: auto;
+}
+.wide {
+  display: none;
+}
+.narrow {
+  max-width: 560px;
+}
+@media (min-width: 900px) {
+  .wide {
+    display: block;
+  }
+  .narrow {
+    display: none;
+  }
+}
+
+/* Paper halo behind every label: the dashed connectors and baseline break
+   under the text instead of running through it (narrow layout at 320–414px). */
+.label,
+.output {
+  paint-order: stroke fill;
+  stroke: var(--card);
+  stroke-width: 6px;
+  stroke-linejoin: round;
+}
+.label {
+  font-family: var(--font-body);
+  fill: var(--ink);
+}
+.output {
+  font-family: var(--font-display);
+  font-weight: var(--fw-semibold);
+  fill: var(--ink);
+}
+.bar {
+  fill: var(--cobalt);
+}
+.neg {
+  stroke: var(--ink);
+  stroke-width: 1.5;
+}
+.hatchLine {
+  stroke: var(--ink);
+  stroke-width: 1;
+}
+.baseline {
+  stroke: var(--ink-2);
+  stroke-width: 1;
+  stroke-dasharray: 4 4;
+}
+.connector {
+  stroke: var(--ink);
+  stroke-width: 1;
+  stroke-dasharray: 3 3;
+}
+.tick {
+  stroke: var(--ink);
+  stroke-width: 2;
+}
+.outLine {
+  stroke: var(--ink);
+  stroke-width: 1;
+}
+.axis {
+  stroke: var(--ink);
+  stroke-width: 1;
+}
+.axisWord {
+  font-family: var(--font-mono);
+  fill: var(--muted);
+}
+
+/* Each contributing row is a link with a full-row hit area */
+.row {
+  outline: none;
+  cursor: pointer;
+  text-decoration: none;
+}
+.row .label {
+  text-decoration: none;
+}
+.hit {
+  fill: transparent;
+  stroke: none;
+}
+.row:focus-visible .hit {
+  stroke: var(--cobalt);
+  stroke-width: 3;
+}
+.row:hover .label,
+.row:focus-visible .label {
+  text-decoration: underline;
+}
+.row:hover .bar {
+  stroke: var(--ink);
+  stroke-width: 1.5;
+}

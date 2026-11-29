@@ -1,0 +1,89 @@
+{
+  "id": "first-90-days",
+  "kicker": "07 · First 90 days",
+  "heading": "If you hire me: my first 90 days",
+  "headingTemplate": "If {company} hires me: my first 90 days",
+  "intro": "A plan, not a record. Each step leans on something I've already done; I'd adjust the rest after the first week.",
+  "defaultVariant": "fullstack",
+  "variantLabel": "Show the plan for",
+  "variantNames": {
+    "fullstack": "Full stack role",
+    "ml": "ML/AI role"
+  },
+  "roleMatch": {
+    "ml": [
+      "ml",
+      "machine learning",
+      "ai",
+      "data",
+      "model"
+    ],
+    "fullstack": [
+      "full stack",
+      "fullstack",
+      "full-stack",
+      "frontend",
+      "backend",
+      "web",
+      "software"
+    ]
+  },
+  "phases": [
+    {
+      "id": "phase-1",
+      "range": "Days 1–30",
+      "title": {
+        "fullstack": "Learn the codebase",
+        "ml": "Learn the data"
+      },
+      "plans": {
+        "fullstack": [
+          "Run the app locally, then map the API routes and the database schema. I built 39 REST APIs on MySQL for AI Powered Claim Assist, so that's where I start reading.",
+          "Ship one small fix with a test in my first two weeks.",
+          "Write a short spec for one module I touch, the way I wrote the FRD for Arohive's Student module at Aroganam."
+        ],
+        "ml": [
+          "Trace the data pipeline end to end and learn where each feature comes from. My predictive-maintenance model started the same way, with 12+ telemetry parameters across 20,000+ records.",
+          "Reproduce one existing model's numbers before I change anything."
+        ]
+      }
+    },
+    {
+      "id": "phase-2",
+      "range": "Days 31–60",
+      "title": {
+        "fullstack": "Own a feature",
+        "ml": "Own an experiment"
+      },
+      "plans": {
+        "fullstack": [
+          "Take one feature from ticket to release: the screen, the API and the database change.",
+          "Cover every endpoint it touches with tests. Claim Assist ships with 75 pytest tests.",
+          "Record each state change it makes, like the audit entry at every one of Claim Assist's 9 workflow stages."
+        ],
+        "ml": [
+          "Run one experiment against a clear baseline. For tabular data I'd start with XGBoost, which I've used for both fraud risk and equipment failure.",
+          "Add SHAP so reviewers can see why the model decides, the same way each Claim Assist fraud score is explained."
+        ]
+      }
+    },
+    {
+      "id": "phase-3",
+      "range": "Days 61–90",
+      "title": {
+        "fullstack": "Reduce friction",
+        "ml": "Ship and explain"
+      },
+      "plans": {
+        "fullstack": [
+          "Pick one slow or fragile part of the system and fix it, with a number before and after.",
+          "Write down what I changed so the next person doesn't have to ask."
+        ],
+        "ml": [
+          "Serve the model behind a FastAPI endpoint with tests, as I did in both projects.",
+          "Write a short note on what the model gets wrong and why."
+        ]
+      }
+    }
+  ]
+}

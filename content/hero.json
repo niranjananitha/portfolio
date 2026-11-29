@@ -1,0 +1,65 @@
+{
+  "id": "top",
+  "sheet": "Sheet 1 of N",
+  "status": "Open to Full Stack & ML Engineer roles · from May 2027",
+  "heading": "I build full-stack apps whose machine learning can explain itself.",
+  "lede": [
+    "I'm a B.E. student in AI and ML in Coimbatore, graduating in May 2027.",
+    "My view: a model score with no reason attached is hard to act on. So I write the FastAPI backend, the Next.js frontend and the XGBoost model, and use SHAP to show why it decided."
+  ],
+  "ctas": [
+    {
+      "label": "View work",
+      "href": "#work",
+      "variant": "primary"
+    },
+    {
+      "label": "Resume",
+      "href": "/Niranjan_P_N.pdf",
+      "variant": "outline",
+      "download": "Niranjan_P_N_Resume.pdf"
+    }
+  ],
+  "summaryLink": {
+    "label": "Read the 30-sec summary",
+    "hint": "or press Ctrl K",
+    "href": "#summary"
+  },
+  "inid": [
+    {
+      "code": "(72)",
+      "label": "Applicant",
+      "value": "Niranjan P N"
+    },
+    {
+      "code": "(54)",
+      "label": "Roles",
+      "value": "Full Stack Developer, ML/AI Engineer"
+    },
+    {
+      "code": "(45)",
+      "label": "Available",
+      "value": "Full-time from May 2027"
+    },
+    {
+      "code": "",
+      "label": "Location",
+      "value": "Coimbatore, Tamil Nadu, India"
+    }
+  ],
+  "preparedFor": {
+    "template": "Prepared for: {company} · Role: {role}",
+    "templateNoRole": "Prepared for: {company}"
+  },
+  "note": "that's what SHAP is for",
+  "proof": [
+    {
+      "text": "AI Powered Claim Assist: 39 REST APIs, 75 pytest tests, SHAP-explained fraud scores",
+      "href": "#project-aegis"
+    },
+    {
+      "text": "Cognizant Hackathon 2026 finalist (team)",
+      "href": "#project-medequip"
+    }
+  ]
+}

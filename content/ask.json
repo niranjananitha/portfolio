@@ -1,0 +1,25 @@
+{
+  "id": "ask",
+  "kicker": "08 · Ask the filing",
+  "heading": "Ask the filing",
+  "intro": "Type a question. A search runs over hand-written notes in your browser. No AI model, no server.",
+  "label": "Ask a question about this filing",
+  "placeholder": "e.g. What did you build at the hackathon?",
+  "submit": "Ask",
+  "evidenceLabel": "Evidence",
+  "relatedLabel": "Related:",
+  "metaTemplate": "Ranked {count} notes in {ms} ms · best match: {title}",
+  "noMatch": "That's below my confidence bar. Send me the question by email instead.",
+  "emailButton": "Ask me by email",
+  "emailSubject": "Question from your portfolio",
+  "emailBodyTemplate": "Hi Niranjan,\n\n{question}\n\n",
+  "noJs": "Without JavaScript, this box emails me your question. Every answer is also somewhere on this page.",
+  "suggestions": [
+    "When can you start?",
+    "What was your part in AI Powered Medical Equipment Predictive Maintenance?",
+    "How does SHAP fit into AI Powered Claim Assist?",
+    "Is the AWS item a certification?",
+    "What did you do at the internship?",
+    "Is the baby chair a patent?"
+  ]
+}

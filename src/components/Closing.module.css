@@ -1,0 +1,278 @@
+/* ---- §7 First 90 days ---- */
+/* Full stack / ML switch (JS only; without JS the default plan shows). */
+.variantSwitch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-bottom: var(--space-6);
+}
+.variantSwitch [aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--paper);
+}
+.phases {
+  list-style: none;
+  display: grid;
+  gap: var(--space-8);
+  border-left: var(--bw-rule) solid var(--ink);
+  padding-left: var(--space-5);
+}
+@media (min-width: 900px) {
+  .phases {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-6);
+    border-left: 0;
+    padding-left: 0;
+  }
+}
+.phase {
+  border-top: var(--bw-ink) solid var(--ink);
+  padding-top: var(--space-4);
+}
+.range {
+  font: var(--fw-medium) var(--step--1) / var(--lh-snug) var(--font-mono);
+  color: var(--cobalt);
+}
+.phaseTitle {
+  margin-top: var(--space-2);
+  font-size: var(--step-1);
+}
+.phase ul {
+  margin-top: var(--space-3);
+  padding-left: var(--space-5);
+  display: grid;
+  gap: var(--space-2);
+}
+
+/* ---- §8 Ask the filing (static fallback) ---- */
+.ask {
+  max-width: 860px;
+}
+.askForm {
+  display: grid;
+  gap: var(--space-2);
+}
+.askLabel {
+  font: var(--fw-medium) var(--step--1) / var(--lh-snug) var(--font-mono);
+  color: var(--muted);
+}
+.askRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+.askRow input {
+  flex: 1 1 260px;
+  min-width: 0;
+  min-height: 52px;
+  padding: 0 var(--space-4);
+  border: var(--bw-ink) solid var(--ink);
+  border-radius: 0;
+  background: var(--card);
+  font: var(--fw-regular) var(--step-0) var(--font-body);
+  color: var(--ink);
+}
+.askRow input::placeholder {
+  color: var(--muted);
+}
+.askRow button {
+  min-height: 52px;
+}
+.noJs {
+  margin-top: var(--space-4);
+  color: var(--ink-2);
+  max-width: var(--measure);
+}
+.answer:empty {
+  display: none;
+}
+.answer {
+  margin-top: var(--space-6);
+}
+.suggestions {
+  list-style: none;
+  margin-top: var(--space-5);
+  border-top: var(--bw-rule) solid var(--rule);
+}
+.suggestions li {
+  border-bottom: var(--bw-rule) solid var(--rule);
+}
+.suggestions a {
+  width: 100%;
+  padding-block: var(--space-1);
+}
+.emailAsk {
+  margin-top: var(--space-6);
+}
+
+/* ---- §9 Correspondence ---- */
+.contactGrid {
+  display: grid;
+  gap: var(--space-9);
+}
+@media (min-width: 900px) {
+  .contactGrid {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    gap: var(--space-11);
+    align-items: start;
+  }
+}
+.left {
+  min-width: 0;
+}
+.abstract {
+  scroll-margin-top: var(--scroll-pad);
+}
+.abstractH {
+  font-size: var(--step-2);
+}
+.bullets {
+  list-style: none;
+  margin-top: var(--space-4);
+}
+.bullets li {
+  padding-block: var(--space-3);
+  border-top: var(--bw-rule) solid var(--rule);
+  font-size: var(--step-ui);
+  line-height: 1.55;
+}
+.abstractBtn {
+  margin-top: var(--space-5);
+}
+.emailWrap {
+  margin-top: var(--space-9);
+}
+:global(html.js) .emailWrap {
+  margin-top: 0;
+}
+.email {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--tap-min);
+  font: var(--fw-semibold) 1.2rem / 1.2 var(--font-display);
+  color: var(--ink);
+  text-decoration-color: var(--cobalt);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 0.24em;
+  overflow-wrap: anywhere;
+}
+@media (min-width: 640px) {
+  .email {
+    font-size: var(--step-2);
+  }
+}
+/* Copy email and Open in Gmail: two matching buttons on one row. */
+.emailActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+.links {
+  margin-top: var(--space-5);
+  border-bottom: var(--bw-rule) solid var(--rule);
+}
+.links > div {
+  display: grid;
+  border-top: var(--bw-rule) solid var(--rule);
+  padding-block: var(--space-1);
+}
+@media (min-width: 640px) {
+  .links > div {
+    grid-template-columns: 7rem minmax(0, 1fr);
+    align-items: center;
+  }
+}
+.links dt {
+  font: var(--fw-medium) var(--step--1) / var(--lh-snug) var(--font-mono);
+  color: var(--muted);
+  padding-top: var(--space-2);
+}
+@media (min-width: 640px) {
+  .links dt {
+    padding-top: 0;
+  }
+}
+.links dd {
+  margin: 0;
+  font-size: var(--step-ui);
+  overflow-wrap: anywhere;
+}
+.formCard {
+  min-width: 0;
+}
+.form {
+  display: grid;
+  gap: var(--space-4);
+}
+.field {
+  display: grid;
+  gap: var(--space-1);
+}
+.field label {
+  font: var(--fw-medium) var(--step--1) / var(--lh-snug) var(--font-mono);
+  color: var(--muted);
+}
+.field input,
+.field textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: 0 var(--space-3);
+  border: var(--bw-ink) solid var(--ink);
+  border-radius: 0;
+  background: var(--paper);
+  font-size: var(--step-ui);
+  color: var(--ink);
+}
+.field textarea {
+  padding-block: var(--space-2);
+  resize: vertical;
+}
+.form button {
+  justify-self: start;
+}
+
+/* ---- Footer ---- */
+.footer {
+  background: var(--paper);
+  border-top: var(--bw-ink) solid var(--ink);
+  padding: var(--space-7) 0 var(--space-9);
+  font-size: var(--step--1);
+  line-height: var(--lh-snug);
+  color: var(--ink-2);
+}
+.footRow {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  align-items: center;
+}
+.footLeft,
+.footRight {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-5);
+}
+.footLeft img {
+  height: 32px;
+  width: auto;
+}
+.contents {
+  margin-top: var(--space-6);
+  padding-top: var(--space-3);
+  border-top: var(--bw-rule) solid var(--rule);
+}
+.contents ol {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--space-5);
+  font-family: var(--font-mono);
+}
+@media (min-width: 900px) {
+  .contents ol {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}

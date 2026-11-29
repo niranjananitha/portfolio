@@ -1,0 +1,247 @@
+{
+  "id": "materials",
+  "kicker": "05 · Materials and methods",
+  "heading": "Materials and methods",
+  "intro": "Each tool links to where I used it on this page. The certification and the course are labelled as what they are.",
+  "usedInLabel": "Used in →",
+  "groups": [
+    {
+      "id": "group-ml",
+      "name": "Machine learning",
+      "items": [
+        {
+          "id": "skill-xgboost",
+          "name": "XGBoost",
+          "usedIn": [
+            "project-aegis",
+            "project-medequip"
+          ]
+        },
+        {
+          "id": "skill-shap",
+          "name": "SHAP",
+          "usedIn": [
+            "project-aegis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "group-languages",
+      "name": "Languages",
+      "items": [
+        {
+          "id": "skill-python",
+          "name": "Python",
+          "usedIn": [
+            "project-aegis",
+            "project-medequip"
+          ],
+          "basis": "FastAPI, XGBoost and pytest are Python libraries"
+        },
+        {
+          "id": "skill-typescript",
+          "name": "TypeScript",
+          "usedIn": [
+            "project-aegis"
+          ]
+        },
+        {
+          "id": "skill-sql",
+          "name": "SQL",
+          "usedIn": [
+            "project-aegis",
+            "project-medequip"
+          ],
+          "basis": "both projects run on MySQL"
+        }
+      ]
+    },
+    {
+      "id": "group-web",
+      "name": "Web",
+      "items": [
+        {
+          "id": "skill-react",
+          "name": "React",
+          "usedIn": [
+            "project-medequip"
+          ],
+          "basis": "team build; my part was backend and the model"
+        },
+        {
+          "id": "skill-nextjs",
+          "name": "Next.js",
+          "usedIn": [
+            "project-aegis",
+            "experience-aroganam"
+          ]
+        },
+        {
+          "id": "skill-fastapi",
+          "name": "FastAPI",
+          "usedIn": [
+            "project-aegis",
+            "project-medequip"
+          ]
+        },
+        {
+          "id": "skill-rest",
+          "name": "REST APIs",
+          "usedIn": [
+            "project-aegis",
+            "experience-aroganam"
+          ]
+        },
+        {
+          "id": "skill-firebase",
+          "name": "Firebase",
+          "usedIn": [
+            "experience-aroganam"
+          ]
+        },
+        {
+          "id": "skill-tailwind",
+          "name": "Tailwind CSS",
+          "usedIn": [
+            "experience-aroganam"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "group-data",
+      "name": "Data and testing",
+      "items": [
+        {
+          "id": "skill-mysql",
+          "name": "MySQL",
+          "usedIn": [
+            "project-aegis",
+            "project-medequip"
+          ]
+        },
+        {
+          "id": "skill-pytest",
+          "name": "pytest",
+          "usedIn": [
+            "project-aegis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "group-cloud",
+      "name": "Cloud and tools",
+      "items": [
+        {
+          "id": "skill-azure",
+          "name": "Azure",
+          "usedIn": [
+            "history-az900-2025"
+          ],
+          "relation": "certified"
+        },
+        {
+          "id": "skill-aws",
+          "name": "AWS",
+          "usedIn": [
+            "history-aws-course-2025"
+          ],
+          "relation": "course"
+        },
+        {
+          "id": "skill-git",
+          "name": "Git/GitHub",
+          "usedIn": [
+            "project-aegis",
+            "project-medequip",
+            "project-ai-agent"
+          ],
+          "basis": "each project is a GitHub repo"
+        }
+      ]
+    }
+  ],
+  "cut": [
+    {
+      "name": "TensorFlow",
+      "reason": "No project, internship or course on this page uses it."
+    },
+    {
+      "name": "Keras",
+      "reason": "No project, internship or course on this page uses it."
+    },
+    {
+      "name": "scikit-learn",
+      "reason": "Not in any project stack in FACTS."
+    },
+    {
+      "name": "CNNs",
+      "reason": "No project, internship or course on this page uses it."
+    },
+    {
+      "name": "Transfer learning",
+      "reason": "No project, internship or course on this page uses it."
+    },
+    {
+      "name": "YOLOv8",
+      "reason": "Only in SafeX and the research paper, both left out."
+    },
+    {
+      "name": "JavaScript",
+      "reason": "No project in FACTS names JavaScript. TypeScript covers AI Powered Claim Assist."
+    },
+    {
+      "name": "Java",
+      "reason": "No project, internship or course on this page uses it."
+    },
+    {
+      "name": "Flask",
+      "reason": "No project uses it. Both backends are FastAPI."
+    },
+    {
+      "name": "SQLAlchemy",
+      "reason": "Not in any project stack in FACTS."
+    },
+    {
+      "name": "Alembic",
+      "reason": "Not in any project stack in FACTS."
+    },
+    {
+      "name": "JWT auth",
+      "reason": "Not in FACTS for any project."
+    },
+    {
+      "name": "SQLite",
+      "reason": "Every project in FACTS uses MySQL."
+    },
+    {
+      "name": "Pandas",
+      "reason": "Not in any project stack in FACTS."
+    },
+    {
+      "name": "NumPy",
+      "reason": "Not in any project stack in FACTS."
+    },
+    {
+      "name": "Matplotlib",
+      "reason": "Not in any project stack in FACTS."
+    },
+    {
+      "name": "Vercel",
+      "reason": "Only in MovieMind, which is left out until it has a live link."
+    },
+    {
+      "name": "Postman",
+      "reason": "No project, internship or course on this page uses it."
+    },
+    {
+      "name": "Google Colab",
+      "reason": "No project, internship or course on this page uses it."
+    }
+  ],
+  "note": "I cut every tool I couldn't link to something here",
+  "certifiedLabel": "Certified →",
+  "courseLabel": "Course →"
+}

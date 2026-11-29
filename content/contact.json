@@ -1,0 +1,43 @@
+{
+  "id": "contact",
+  "kicker": "09 · Correspondence",
+  "heading": "Write to me",
+  "intro": [
+    "I'm looking for Full Stack Developer and ML/AI Engineer roles, full-time from May 2027.",
+    "Email reaches me directly. The form below only writes the email for you."
+  ],
+  "email": "niranjanperumalsamy@gmail.com",
+  "gmail": {
+    "label": "Open in Gmail",
+    "href": "https://mail.google.com/mail/?view=cm&fs=1&to=niranjanperumalsamy@gmail.com"
+  },
+  "form": {
+    "fields": [
+      {
+        "name": "company",
+        "label": "Company",
+        "required": false
+      },
+      {
+        "name": "role",
+        "label": "Role",
+        "required": false
+      },
+      {
+        "name": "name",
+        "label": "Your name",
+        "required": false
+      }
+    ],
+    "submit": "Compose email",
+    "subjectTemplate": "{role} role at {company}",
+    "subjectFallback": "Role at your company",
+    "bodyTemplate": "Hi Niranjan,\n\nI'm {name} from {company}. I'd like to talk about the {role} role.\n\n"
+  },
+  "links": [
+    "github",
+    "linkedin",
+    "leetcode"
+  ],
+  "resumeLabel": "Download resume (PDF)"
+}

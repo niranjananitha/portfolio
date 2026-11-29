@@ -1,0 +1,367 @@
+/* Shared primitives: bands, section head, buttons, cards, figure frames,
+   numeral keys, margin notes, tap-size links. Values from docs/DESIGN.md §4. */
+
+/* ---- Bands ---- */
+.band {
+  padding-block: var(--section-pad);
+}
+.paper {
+  background: var(--paper);
+}
+.sheet {
+  background: var(--sheet);
+}
+
+/* ---- Section head (DESIGN §4.4) ---- */
+.sheetHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-4);
+  border-top: var(--bw-ink) solid var(--ink);
+  padding-top: var(--space-3);
+}
+.kicker {
+  font: var(--fw-medium) var(--step--1) / var(--lh-snug) var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-kicker);
+  color: var(--cobalt);
+}
+.sheetNo {
+  font: var(--fw-regular) var(--step--1) / var(--lh-snug) var(--font-mono);
+  color: var(--muted);
+  font-variant-numeric: tabular-nums lining-nums;
+  white-space: nowrap;
+}
+.secHead {
+  max-width: var(--sec-head-maxw);
+  margin-bottom: var(--sec-head-gap);
+}
+.secHead h2 {
+  margin-top: var(--space-5);
+  font-size: var(--text-h2);
+  line-height: var(--lh-head);
+  letter-spacing: var(--ls-head);
+}
+/* Section header with an aside (GitHub panel) on the right at >=900px */
+.headRow {
+  display: grid;
+  gap: 0 var(--col-gap);
+  margin-bottom: var(--sec-head-gap);
+}
+.headRow > .secHead {
+  margin-bottom: 0;
+}
+.headRow > aside {
+  margin-top: var(--space-6);
+}
+@media (min-width: 900px) {
+  .headRow {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .headRow > aside {
+    margin-top: var(--space-5);
+  }
+}
+.secIntro {
+  margin-top: var(--space-4);
+  color: var(--ink-2);
+  max-width: var(--measure);
+}
+
+/* ---- Buttons (DESIGN §4.2) ---- */
+.btn {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: var(--tap-min);
+  min-width: var(--tap-min);
+  padding: 0 var(--space-5);
+  border: var(--bw-ink) solid var(--ink);
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--ink);
+  font: var(--fw-semibold) var(--step-ui) / 1.2 var(--font-body);
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color var(--dur-base) var(--ease-out);
+}
+.btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--ink);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform var(--dur-base) var(--ease-out);
+}
+.btn:hover::before,
+.btn:focus-visible::before {
+  transform: scaleX(1);
+}
+.btn:hover,
+.btn:focus-visible {
+  color: var(--paper);
+}
+.btn:active::before {
+  transform: scaleX(1);
+  transition-duration: 0ms;
+}
+.primary {
+  background: var(--ink);
+  color: var(--paper);
+}
+.primary::before {
+  background: var(--cobalt);
+}
+.primary:hover,
+.primary:focus-visible {
+  color: var(--paper);
+}
+.lg {
+  min-height: 52px;
+  padding: 0 var(--space-6);
+}
+.sm {
+  padding: 0 var(--space-4);
+}
+
+/* ---- Cards (DESIGN §4.3) ---- */
+.card {
+  background: var(--card);
+  border: var(--bw-rule) solid var(--rule);
+  border-radius: 0;
+}
+.strip {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-1) var(--space-3);
+  flex-wrap: wrap;
+  padding: var(--space-2) var(--space-4);
+  border-bottom: var(--bw-rule) solid var(--rule);
+  font: var(--fw-medium) var(--step--1) / var(--lh-snug) var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-mono-caps);
+  color: var(--muted);
+}
+.cardBody {
+  padding: var(--space-5);
+}
+@media (min-width: 900px) {
+  .cardBody {
+    padding: var(--space-8);
+  }
+}
+
+/* ---- Figure frame (DESIGN §4.5) ---- */
+.fig {
+  border: var(--bw-rule) solid var(--ink);
+  background: var(--card);
+  margin: 0;
+  transition: border-color var(--dur-fast) var(--ease-out), box-shadow var(--dur-fast) var(--ease-out);
+}
+.fig:hover,
+.fig:focus-within,
+.fig:active,
+.fig[data-hovered] {
+  border-color: var(--cobalt);
+  box-shadow: inset 0 0 0 1px var(--cobalt);
+}
+.figHead {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-4);
+  border-bottom: var(--bw-rule) solid var(--rule);
+  font: var(--fw-regular) var(--step--1) / var(--lh-snug) var(--font-mono);
+  color: var(--muted);
+  transition: border-color var(--dur-fast) var(--ease-out);
+}
+.figHead > :first-child {
+  color: var(--ink);
+  font-weight: var(--fw-medium);
+  transition: color var(--dur-fast) var(--ease-out);
+}
+.fig:hover .figHead,
+.fig:focus-within .figHead,
+.fig:active .figHead,
+.fig[data-hovered] .figHead {
+  border-bottom-color: var(--cobalt);
+}
+.fig:hover .figHead > :first-child,
+.fig:focus-within .figHead > :first-child,
+.fig:active .figHead > :first-child,
+.fig[data-hovered] .figHead > :first-child {
+  color: var(--cobalt);
+}
+.figDraw {
+  padding: var(--space-3);
+  background-color: var(--card);
+  background-image: var(--drafting-grid);
+  background-size: var(--grid-size) var(--grid-size);
+  background-position: -1px -1px;
+  transition: background-color var(--dur-fast) var(--ease-out);
+}
+.fig:hover .figDraw,
+.fig:focus-within .figDraw,
+.fig:active .figDraw,
+.fig[data-hovered] .figDraw {
+  background-color: var(--paper);
+}
+.figReadout {
+  min-height: calc(2 * var(--lh-snug) * 1em);
+  padding: var(--space-3) var(--space-4);
+  border-top: var(--bw-rule) solid var(--rule);
+  font: var(--fw-regular) var(--step--1) / var(--lh-snug) var(--font-mono);
+  color: var(--ink);
+  transition: border-color var(--dur-fast) var(--ease-out);
+}
+.fig:hover .figReadout,
+.fig:focus-within .figReadout,
+.fig:active .figReadout,
+.fig[data-hovered] .figReadout {
+  border-top-color: var(--cobalt);
+}
+@media (min-width: 900px) {
+  .figDraw {
+    padding: var(--space-6);
+  }
+}
+.figDraw img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.figCap {
+  padding: var(--space-3) var(--space-4);
+  border-top: var(--bw-rule) solid var(--rule);
+  font: var(--fw-regular) var(--step--1) / var(--lh-snug) var(--font-mono);
+  color: var(--ink-2);
+}
+.figCap b {
+  display: block;
+  font-weight: var(--fw-medium);
+  color: var(--ink);
+}
+
+/* Numeral key under a figure (DESIGN §4.6) */
+.key {
+  display: grid;
+  grid-template-columns: 3rem minmax(0, 1fr);
+  gap: var(--space-1) var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border-top: var(--bw-rule) solid var(--rule);
+  font: var(--fw-regular) var(--step--1) / var(--lh-snug) var(--font-mono);
+  color: var(--ink-2);
+}
+.key dt {
+  color: var(--cobalt);
+  font-weight: var(--fw-medium);
+}
+.key dd {
+  margin: 0;
+}
+
+/* SVG drawing helpers shared by FIG. 2 and FIG. 3 */
+.svg {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+.numeral {
+  font-family: var(--font-mono);
+  font-weight: var(--fw-medium);
+  fill: var(--cobalt);
+}
+.leader {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+
+/* ---- Margin note (DESIGN §4.7) ---- */
+.note {
+  display: block;
+  max-width: 24ch;
+  margin-top: var(--space-3);
+  font: var(--fw-regular) var(--step-1) / var(--lh-hand) var(--font-hand);
+  color: var(--pencil);
+  transform: rotate(-1.5deg);
+  transform-origin: left top;
+}
+
+/* ---- Standalone links: 44px targets ---- */
+.tap {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--tap-min);
+  min-width: var(--tap-min);
+}
+
+/* ---- dl rows (project fields, contact links) ---- */
+.pbr > div {
+  display: grid;
+  gap: var(--space-1);
+  padding-block: var(--space-3);
+  border-top: var(--bw-rule) solid var(--rule);
+}
+@media (min-width: 640px) {
+  .pbr > div {
+    grid-template-columns: var(--dt-col) minmax(0, 1fr);
+    gap: var(--space-2) var(--space-6);
+  }
+  .pbr dd {
+    grid-column: 2;
+  }
+}
+.pbr dt {
+  font: var(--fw-medium) var(--step--1) / var(--lh-snug) var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-mono-caps);
+  color: var(--muted);
+  padding-top: 2px;
+}
+.pbr dd {
+  margin: 0;
+  font-size: var(--step-ui);
+  line-height: 1.55;
+}
+.pbr .item {
+  position: relative;
+  padding-left: var(--space-4);
+}
+.pbr .item::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.72em;
+  width: 8px;
+  height: 1px;
+  background: var(--ink-2);
+}
+.pbr dd ul {
+  list-style: none;
+  display: grid;
+  gap: var(--space-2);
+}
+.pbr dd li {
+  position: relative;
+  padding-left: var(--space-4);
+}
+.pbr dd li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.72em;
+  width: 8px;
+  height: 1px;
+  background: var(--ink-2);
+}

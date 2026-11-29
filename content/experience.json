@@ -1,0 +1,86 @@
+{
+  "id": "experience",
+  "kicker": "03 · Experience",
+  "heading": "Experience and education",
+  "entries": [
+    {
+      "id": "experience-aroganam",
+      "title": "Full Stack Intern",
+      "org": "Aroganam Technologies",
+      "location": "Coimbatore",
+      "date": "May 2026",
+      "duration": "1 month",
+      "dateLine": "May 2026 · 1 month · Coimbatore",
+      "bullets": [
+        "Built the company website with Next.js, Tailwind CSS and Firebase.",
+        "Wrote the FRD for the Student module of Arohive, a multi-role platform: 22 profile attributes, 11 feature areas, full CRUD.",
+        "Worked across frontend, backend, REST API integration and database design."
+      ],
+      "scope": [
+        "Frontend",
+        "Backend",
+        "REST API integration",
+        "Database design"
+      ],
+      "figures": [
+        {
+          "n": "22",
+          "label": "profile attributes"
+        },
+        {
+          "n": "11",
+          "label": "feature areas"
+        }
+      ],
+      "stack": [
+        "Next.js",
+        "Tailwind CSS",
+        "Firebase"
+      ],
+      "missing": [
+        "live URL of the company website"
+      ]
+    }
+  ],
+  "note": "one month, one website, one 11-area FRD",
+  "education": {
+    "id": "education-skct",
+    "kind": "Education",
+    "dateLine": "Sep 2023 – May 2027 · Coimbatore",
+    "school": "Sri Krishna College of Technology",
+    "degree": "B.E. in Artificial Intelligence and Machine Learning",
+    "start": "Sep 2023",
+    "end": "May 2027",
+    "facts": [
+      {
+        "label": "Graduating",
+        "value": "May 2027"
+      },
+      {
+        "label": "Then",
+        "value": "Full-time, Full Stack or ML/AI"
+      },
+      {
+        "label": "CGPA",
+        "value": "7.15"
+      }
+    ],
+    "timelineLabel": "Built during the degree",
+    "milestones": [
+      {
+        "ref": "history-registered-design-2024",
+        "label": "Registered design"
+      },
+      {
+        "ref": "history-az900-2025",
+        "label": "Azure AZ-900"
+      },
+      {
+        "ref": "history-aroganam-2026",
+        "label": "Full Stack internship"
+      }
+    ],
+    "startLabel": "Start",
+    "endLabel": "Graduate"
+  }
+}

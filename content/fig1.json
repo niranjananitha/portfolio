@@ -1,0 +1,61 @@
+{
+  "id": "fig1",
+  "kicker": "01 · FIG. 1",
+  "heading": "Why shortlist Niranjan?",
+  "intro": "If a shortlist were a model output, these are the features I'd point to. Click a bar to see its evidence.",
+  "base": "Average fresher",
+  "output": "Shortlist",
+  "caption": "Illustrative, not a trained model. Every bar links to its evidence.",
+  "bars": [
+    {
+      "id": "bar-full-stack",
+      "label": "Works across the full stack",
+      "direction": "+",
+      "magnitude": "large",
+      "anchor": "project-aegis",
+      "evidence": "AI Powered Claim Assist: Next.js portals, 39 REST APIs in FastAPI, MySQL underneath."
+    },
+    {
+      "id": "bar-explainable-ml",
+      "label": "Explainable ML in real code",
+      "direction": "+",
+      "magnitude": "large",
+      "anchor": "project-aegis",
+      "evidence": "XGBoost scores each claim's fraud risk 0–100. SHAP explains each score."
+    },
+    {
+      "id": "bar-tested-backend",
+      "label": "Tested code (75 pytest tests)",
+      "direction": "+",
+      "magnitude": "medium",
+      "anchor": "project-aegis",
+      "evidence": "AI Powered Claim Assist has 75 pytest tests."
+    },
+    {
+      "id": "bar-hackathon-finalist",
+      "label": "Hackathon finalist",
+      "direction": "+",
+      "magnitude": "medium",
+      "anchor": "project-medequip",
+      "evidence": "Team finalist at Cognizant Hackathon 2026 with AI Powered Medical Equipment Predictive Maintenance. My part was backend and ML."
+    },
+    {
+      "id": "bar-internship",
+      "label": "Industry internship",
+      "direction": "+",
+      "magnitude": "small",
+      "anchor": "experience-aroganam",
+      "evidence": "Full Stack Intern at Aroganam Technologies, May 2026, for one month."
+    },
+    {
+      "id": "bar-cgpa",
+      "label": "CGPA 7.15",
+      "direction": "-",
+      "magnitude": "small",
+      "anchor": "education-skct",
+      "evidence": "B.E. in AI and ML at Sri Krishna College of Technology. CGPA 7.15, shown as is."
+    }
+  ],
+  "note": "yes, it's a little biased",
+  "noteTarget": "bar-cgpa"
+}

@@ -1,0 +1,143 @@
+{
+  "name": "Niranjan P N",
+  "positioning": "I build full-stack apps whose machine learning can explain itself.",
+  "status": "Open to Full Stack & ML Engineer roles · from May 2027",
+  "lede": [
+    "I'm a B.E. student in AI and ML in Coimbatore, graduating in May 2027.",
+    "My view: a model score with no reason attached is hard to act on. So I write the FastAPI backend, the Next.js frontend and the XGBoost model, and use SHAP to show why it decided."
+  ],
+  "location": "Coimbatore, Tamil Nadu, India",
+  "sections": [
+    {
+      "id": "top",
+      "label": "Front page",
+      "kicker": "00"
+    },
+    {
+      "id": "fig1",
+      "label": "FIG. 1",
+      "kicker": "01"
+    },
+    {
+      "id": "work",
+      "label": "Work",
+      "kicker": "02"
+    },
+    {
+      "id": "experience",
+      "label": "Experience",
+      "kicker": "03"
+    },
+    {
+      "id": "claims",
+      "label": "Claims",
+      "kicker": "04"
+    },
+    {
+      "id": "materials",
+      "label": "Materials and methods",
+      "kicker": "05"
+    },
+    {
+      "id": "history",
+      "label": "Record",
+      "kicker": "06"
+    },
+    {
+      "id": "first-90-days",
+      "label": "First 90 days",
+      "kicker": "07"
+    },
+    {
+      "id": "ask",
+      "label": "Ask the filing",
+      "kicker": "08"
+    },
+    {
+      "id": "contact",
+      "label": "Correspondence",
+      "kicker": "09"
+    },
+    {
+      "id": "summary",
+      "label": "30-sec summary",
+      "kicker": "Summary"
+    }
+  ],
+  "nav": {
+    "logo": {
+      "src": "/brand/mark.svg",
+      "alt": ""
+    },
+    "links": [
+      {
+        "label": "Work",
+        "href": "#work"
+      },
+      {
+        "label": "Experience",
+        "href": "#experience"
+      },
+      {
+        "label": "Claims",
+        "href": "#claims"
+      },
+      {
+        "label": "Record",
+        "href": "#history"
+      },
+      {
+        "label": "Contact",
+        "href": "#contact"
+      }
+    ],
+    "commandButton": {
+      "label": "Search",
+      "kbd": "Ctrl K",
+      "kbdMac": "⌘ K",
+      "noJsHref": "#ask"
+    },
+    "summaryButton": {
+      "label": "30-sec summary",
+      "noJsHref": "#summary"
+    },
+    "resumeButton": {
+      "label": "Resume"
+    }
+  },
+  "links": [
+    {
+      "id": "github",
+      "label": "GitHub",
+      "display": "github.com/niranjananitha",
+      "href": "https://github.com/niranjananitha"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "display": "linkedin.com/in/niranjan-p-n-1545a2290",
+      "href": "https://www.linkedin.com/in/niranjan-p-n-1545a2290"
+    },
+    {
+      "id": "leetcode",
+      "label": "LeetCode",
+      "display": "leetcode.com/u/Niranjananitha",
+      "href": "https://leetcode.com/u/Niranjananitha/"
+    }
+  ],
+  "email": "niranjanperumalsamy@gmail.com",
+  "resume": {
+    "href": "/Niranjan_P_N.pdf",
+    "downloadName": "Niranjan_P_N_Resume.pdf",
+    "label": "Resume"
+  },
+  "footer": {
+    "copyright": "© 2026 Niranjan P N · Coimbatore",
+    "builtWith": "Built with Next.js and hand-written CSS. No templates.",
+    "backToTop": "Back to top"
+  },
+  "missing": [
+    "internships before May 2027",
+    "logo meaning (NA)"
+  ]
+}

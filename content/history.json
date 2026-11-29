@@ -1,0 +1,85 @@
+{
+  "id": "history",
+  "kicker": "06 · Prosecution history",
+  "heading": "Prosecution history",
+  "intro": "Hackathons, the registered design, a certification, a course and the internship. Newest first.",
+  "entries": [
+    {
+      "id": "history-aroganam-2026",
+      "date": "May 2026",
+      "kind": "Internship",
+      "title": "Full Stack Intern, Aroganam Technologies",
+      "body": "One month in Coimbatore.",
+      "link": "experience-aroganam"
+    },
+    {
+      "id": "history-cognizant-2026",
+      "date": "2026",
+      "kind": "Hackathon",
+      "title": "Cognizant Hackathon 2026, finalist",
+      "body": "Team project: AI Powered Medical Equipment Predictive Maintenance.",
+      "link": "project-medequip"
+    },
+    {
+      "id": "history-industri-2026",
+      "date": "2026",
+      "kind": "Hackathon",
+      "title": "INDUSTRI AI Hackathon, IIT Madras",
+      "body": "Built a real-time credit risk system in 24 hours.",
+      "missing": [
+        "team or solo",
+        "my part",
+        "result",
+        "public link (repo, certificate or result page)"
+      ]
+    },
+    {
+      "id": "history-deloitte-2026",
+      "date": "Jan 2026",
+      "kind": "Simulation",
+      "title": "Deloitte Australia Data Analytics Job Simulation",
+      "body": "On Forage.",
+      "missing": [
+        "Forage certificate URL"
+      ]
+    },
+    {
+      "id": "history-az900-2025",
+      "date": "Jun 2025",
+      "kind": "Certification",
+      "title": "Microsoft Certified: Azure Fundamentals (AZ-900)",
+      "body": "Issued by Microsoft.",
+      "missing": [
+        "Microsoft Learn credential URL"
+      ]
+    },
+    {
+      "id": "history-aws-course-2025",
+      "date": "Feb 2025",
+      "kind": "Course",
+      "title": "AWS Cloud Practitioner Essentials",
+      "body": "A course from Amazon Web Services, not the certification."
+    },
+    {
+      "id": "history-registered-design-2024",
+      "date": "Aug 2024",
+      "kind": "Registered design",
+      "title": "Registered industrial design: baby chair with integrated airbag",
+      "body": "Registered with the Govt. of India.",
+      "figure": {
+        "src": "/images/registered-design-baby-chair.jpeg",
+        "width": 1280,
+        "height": 675,
+        "alt": "3D render of a high chair with a grey tray, dark seat, metal legs and a U-shaped cushion on the backrest.",
+        "caption": "Registered design, Govt. of India, Aug 2024: baby chair with integrated airbag. 3D molecular point cloud sampled from the owner's render, with illustrative depth."
+      },
+      "missing": [
+        "design number",
+        "co-inventors",
+        "legal type",
+        "public design record URL"
+      ]
+    }
+  ],
+  "note": "a registered design, not a patent"
+}

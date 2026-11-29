@@ -1,0 +1,75 @@
+{
+  "id": "claims",
+  "kicker": "04 · Claims",
+  "heading": "Claims",
+  "intro": "My resume, written as patent claims. Each claim links to its evidence on this page.",
+  "preamble": "What is claimed is:",
+  "claims": [
+    {
+      "id": "claim-1",
+      "number": 1,
+      "dependsOn": null,
+      "text": "A full-stack engineer who builds FastAPI and MySQL backends, Next.js frontends, and the ML models between them.",
+      "evidence": "project-aegis"
+    },
+    {
+      "id": "claim-2",
+      "number": 2,
+      "dependsOn": 1,
+      "text": "The engineer of claim 1, wherein AI Powered Claim Assist has 39 REST APIs and an audited 9-stage workflow.",
+      "evidence": "project-aegis"
+    },
+    {
+      "id": "claim-3",
+      "number": 3,
+      "dependsOn": 2,
+      "text": "The engineer of claim 2, wherein XGBoost scores each claim's fraud risk 0–100 on synthetic data, and SHAP explains each score.",
+      "evidence": "project-aegis"
+    },
+    {
+      "id": "claim-4",
+      "number": 4,
+      "dependsOn": 2,
+      "text": "The engineer of claim 2, wherein the project has 75 pytest tests.",
+      "evidence": "project-aegis"
+    },
+    {
+      "id": "claim-5",
+      "number": 5,
+      "dependsOn": 1,
+      "text": "The engineer of claim 1, a Cognizant Hackathon 2026 finalist on the AI Powered Medical Equipment Predictive Maintenance team.",
+      "evidence": "project-medequip"
+    },
+    {
+      "id": "claim-6",
+      "number": 6,
+      "dependsOn": 5,
+      "text": "The engineer of claim 5, whose part was the XGBoost failure model, the FastAPI backend and the MySQL database.",
+      "evidence": "project-medequip"
+    },
+    {
+      "id": "claim-7",
+      "number": 7,
+      "dependsOn": 1,
+      "text": "The engineer of claim 1, who built the Aroganam Technologies website and wrote a Student-module FRD in a one-month internship.",
+      "evidence": "experience-aroganam"
+    },
+    {
+      "id": "claim-8",
+      "number": 8,
+      "dependsOn": 1,
+      "text": "The engineer of claim 1, who built a real-time credit risk system in 24 hours at the INDUSTRI AI Hackathon, IIT Madras.",
+      "evidence": "history-industri-2026",
+      "evidenceNote": "No public link yet"
+    },
+    {
+      "id": "claim-9",
+      "number": 9,
+      "dependsOn": 1,
+      "text": "The engineer of claim 1, holding a registered industrial design, Govt. of India, for a baby chair with an integrated airbag.",
+      "evidence": "history-registered-design-2024",
+      "evidenceNote": "No public link yet"
+    }
+  ],
+  "note": "claim 9 is the only one with a cushion"
+}

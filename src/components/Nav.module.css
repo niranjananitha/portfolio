@@ -1,0 +1,140 @@
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-nav);
+  height: var(--nav-h);
+  background: var(--paper);
+  border-bottom: var(--bw-rule) solid var(--rule);
+}
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  height: 100%;
+}
+.logo {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--tap-min);
+  min-width: var(--tap-min);
+  flex: none;
+}
+.logo {
+  gap: var(--space-2);
+  color: var(--ink);
+  text-decoration: none;
+}
+.logo img {
+  height: var(--logo-h);
+  width: auto;
+}
+.name {
+  font: var(--fw-semibold) 1.125rem / 1 var(--font-display);
+  letter-spacing: var(--ls-head);
+  white-space: nowrap;
+}
+.logo:hover {
+  color: var(--ink);
+}
+/* Below 480px the top bar holds logo + name + Menu; Resume moves into the menu. */
+.resumeTop {
+  display: none;
+}
+.resumeMenu {
+  display: contents;
+}
+@media (min-width: 480px) {
+  .resumeTop {
+    display: contents;
+  }
+  .resumeMenu {
+    display: none;
+  }
+}
+
+.desktop,
+.desktopOnly {
+  display: none;
+}
+.links {
+  list-style: none;
+  display: flex;
+  gap: var(--space-4);
+}
+.link {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--tap-min);
+  min-width: var(--tap-min);
+  padding-inline: var(--space-2);
+  color: var(--ink);
+  font: var(--fw-regular) var(--step-ui) / 1 var(--font-body);
+  text-decoration: none;
+  transition: none;
+}
+.link:hover {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 6px;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+.action kbd {
+  margin-left: var(--space-1);
+}
+
+/* Mobile menu: <details>, opens without JS */
+.menu {
+  position: static;
+}
+.menuButton {
+  list-style: none;
+}
+.menuButton::-webkit-details-marker {
+  display: none;
+}
+.menuButton::marker {
+  content: "";
+}
+.panel {
+  position: absolute;
+  top: var(--nav-h);
+  left: 0;
+  right: 0;
+  z-index: var(--z-menu);
+  background: var(--paper);
+  border-bottom: var(--bw-ink) solid var(--ink);
+  padding-bottom: var(--space-5);
+}
+.menuLinks {
+  list-style: none;
+}
+.menuLinks .link {
+  display: flex;
+  min-height: 48px;
+  border-bottom: var(--bw-rule) solid var(--rule);
+  padding-inline: 0;
+}
+.menuActions {
+  display: grid;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+
+@media (min-width: 1100px) {
+  .desktop {
+    display: block;
+  }
+  .desktopOnly {
+    display: contents;
+  }
+  .menu {
+    display: none;
+  }
+}

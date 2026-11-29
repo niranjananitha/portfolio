@@ -1,0 +1,173 @@
+/*
+  Design tokens for "The Filing".
+  Source: docs/BUILD_PROMPT.md §6, docs/PATTERNS.md, docs/DECISIONS.md.
+  Spec and usage rules: docs/DESIGN.md. Contrast table: DESIGN.md §10.
+  Custom properties only. Components live in CSS Modules.
+
+  Font variables (--ff-*) are set by next/font in src/app/layout.tsx:
+    Source_Serif_4  -> variable "--ff-serif"  (axes: opsz; weights 600, 700)
+    IBM_Plex_Sans   -> variable "--ff-sans"   (weights 400, 600)
+    JetBrains_Mono  -> variable "--ff-mono"   (weights 400, 500)
+    Kalam           -> variable "--ff-hand"   (weight 400)
+  All Latin subset only.
+
+  Breakpoints (media queries cannot read custom properties, so use the raw
+  values): 640px, 900px, 1100px. Mobile first, min-width queries.
+*/
+
+:root {
+  color-scheme: light;
+
+  /* ---- Colour (§6, exact) ---- */
+  --paper: #f3f0e8;   /* page background */
+  --sheet: #e9e5da;   /* alternate section bands */
+  --card: #fbfaf6;    /* cards, figure drawing area, dialogs, inputs on sheet */
+  --ink: #151515;     /* text, borders on buttons and sheet heads */
+  --ink-2: #3b3832;   /* secondary text */
+  --muted: #5f594f;   /* labels, meta, sheet numbers */
+  --cobalt: #2340c8;  /* links, numerals, kickers, focus, positive bars */
+  --pencil: #b3302a;  /* margin notes ONLY. Never buttons, headings, fills, bars */
+  --rule: rgba(21, 21, 21, 0.16); /* hairline dividers, card borders */
+  --grid: rgba(35, 64, 200, 0.06); /* drafting grid lines only */
+
+  /* Semantic aliases */
+  --text: var(--ink);
+  --text-2: var(--ink-2);
+  --text-muted: var(--muted);
+  --link: var(--cobalt);
+  --focus: var(--cobalt);
+  --backdrop: rgba(21, 21, 21, 0.32); /* dialog ::backdrop, flat tint, no blur */
+
+  /* ---- Drafting grid (24px). Hero band and figure drawing areas only ---- */
+  --grid-size: 24px;
+  --drafting-grid:
+    linear-gradient(to bottom, var(--grid) 1px, transparent 1px),
+    linear-gradient(to right, var(--grid) 1px, transparent 1px);
+  /* usage: background-color: var(--paper);
+            background-image: var(--drafting-grid);
+            background-size: var(--grid-size) var(--grid-size);
+            background-position: -1px -1px; */
+
+  /* ---- Font families ---- */
+  --font-display: var(--ff-serif), Georgia, "Times New Roman", serif;
+  --font-body: var(--ff-sans), system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: var(--ff-mono), ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
+  --font-hand: var(--ff-hand), "Segoe Print", "Bradley Hand", cursive;
+
+  /* ---- Font weights (only these are loaded) ---- */
+  --fw-regular: 400;   /* body, mono, hand */
+  --fw-medium: 500;    /* mono kickers, labels, numerals */
+  --fw-semibold: 600;  /* body strong, buttons, serif H2/H3 */
+  --fw-bold: 700;      /* serif H1 */
+
+  /* ---- Type scale: ratio 1.25, base 18px (1.125rem at 16px root) ---- */
+  --step--2: 0.72rem;    /* 11.5px  reserved: kbd glyphs only, never running text */
+  --step--1: 0.9rem;     /* 14.4px  kickers, dt labels, captions, meta, sheet labels */
+  --step-0: 1.125rem;    /* 18px    body */
+  --step-1: 1.406rem;    /* 22.5px  lede, margin notes, H3 small */
+  --step-2: 1.758rem;    /* 28.1px  H3, skill group names */
+  --step-3: 2.197rem;    /* 35.2px  featured H3, email link, dialog H2 */
+  --step-4: 2.747rem;    /* 43.9px  H2 max */
+  --step-5: 3.433rem;    /* 54.9px */
+  --step-6: 4.291rem;    /* 68.7px */
+  --step-ui: 1rem;       /* 16px    nav links, buttons, dense dd, inputs. Off-scale UI size */
+
+  --text-h1: clamp(2.6rem, 6vw, 4.6rem);           /* 41.6 to 73.6px */
+  --text-h2: clamp(2.197rem, 4vw, 2.747rem);       /* step 3 to step 4 */
+  --text-h3: var(--step-2);
+
+  /* Line heights */
+  --lh-display: 1.05;  /* H1 */
+  --lh-head: 1.15;     /* H2, H3 */
+  --lh-snug: 1.4;      /* lede, dd, mono labels, buttons */
+  --lh-body: 1.65;     /* body */
+  --lh-hand: 1.2;      /* margin notes */
+
+  /* Letter spacing */
+  --ls-display: -0.02em;
+  --ls-head: -0.015em;
+  --ls-mono-caps: 0.08em; /* uppercase mono labels */
+  --ls-kicker: 0.1em;
+
+  /* Measures */
+  --measure: 62ch;
+  --measure-lede: 46ch;
+  --measure-h1: 16ch;
+
+  /* ---- Spacing: 4px base ---- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 32px;
+  --space-9: 40px;
+  --space-10: 48px;
+  --space-11: 56px;
+  --space-12: 64px;
+  --space-13: 80px;
+  --space-14: 104px;
+
+  /* ---- Layout ---- */
+  --maxw: 1120px;
+  --gutter: 20px;          /* 40px at >=900px, see override below */
+  --section-pad: 80px;     /* 104px at >=900px */
+  --sec-head-maxw: 760px;
+  --sec-head-gap: 40px;    /* space under a section header */
+  --col-gap: 40px;         /* main two-column gap at >=900px */
+  --card-gap: 28px;        /* 2-up project cards */
+  --dt-col: 9.5rem;        /* project dl term column */
+  --nav-h: 64px;
+  --progress-h: 2px;
+  --logo-h: 30px;          /* nav-logo.svg, allowed 28 to 32px */
+
+  /* ---- Borders and shape ---- */
+  --bw-rule: 1px;          /* dividers, card borders, figure frames */
+  --bw-ink: 1.5px;         /* buttons, inputs, sheet-head top rule, footer rule */
+  --bw-accent: 2px;        /* nav progress rule, active nav underline */
+  --radius: 0;             /* everywhere. No exceptions */
+
+  /* ---- Motion ---- */
+  --dur-fast: 180ms;       /* dialog/toast fade, menu */
+  --dur-base: 280ms;       /* button fill slide, fade-up reveal */
+  --dur-slow: 400ms;       /* bar draw-in, leader-line draw-in */
+  --stagger: 60ms;         /* between FIG. 1 bars */
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --reveal-y: 8px;
+
+  /* ---- Accessibility ---- */
+  --focus-width: 3px;
+  --focus-offset: 3px;     /* keeps the cobalt ring on the page colour, never on ink */
+  --focus-ring: var(--focus-width) solid var(--focus);
+  --tap-min: 44px;
+  --scroll-pad: calc(var(--nav-h) + 12px);
+
+  /* ---- Z-index ---- */
+  --z-base: 0;
+  --z-raised: 1;           /* margin notes, figure overlays */
+  --z-nav: 50;
+  --z-menu: 60;            /* mobile nav panel */
+  --z-toast: 90;
+  --z-skip: 100;
+  /* native <dialog> uses the top layer and needs no z-index */
+}
+
+@media (min-width: 900px) {
+  :root {
+    --gutter: 40px;
+    --section-pad: 104px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur-base: 0ms;
+    --dur-slow: 0ms;
+    --stagger: 0ms;
+    --reveal-y: 0px;
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "id": "work",
+  "kicker": "02 · Description of the work",
+  "heading": "Description of the work",
+  "intro": "Three projects from 2025 and 2026. Each one lists what I built and what is not on this page yet.",
+  "fieldLabels": {
+    "problem": "Problem",
+    "built": "What I built",
+    "role": "My role",
+    "result": "Result",
+    "stack": "Stack",
+    "links": "Links",
+    "differently": "What I'd do differently",
+    "notYet": "Not yet on this page"
+  },
+  "projects": [
+    {
+      "id": "project-aegis",
+      "name": "AI Powered Claim Assist",
+      "year": "2026",
+      "kind": "AI-powered insurance claims platform",
+      "problem": "An insurance claims platform needs separate portals for clients, agents and managers. Its fraud-risk scores need a reason behind them.",
+      "built": [
+        "Role-based portals for clients, agents and managers.",
+        "39 REST APIs in FastAPI, backed by MySQL.",
+        "A 9-stage claim workflow that writes an audit entry at every transition.",
+        "An XGBoost model that scores each claim's fraud risk from 0 to 100. SHAP explains each score.",
+        "Documents are handled as text and form fields. There is no OCR."
+      ],
+      "result": "It has 75 pytest tests. It uses a synthetic dataset, not real claims.",
+      "stack": [
+        "FastAPI",
+        "MySQL",
+        "Next.js",
+        "TypeScript",
+        "XGBoost",
+        "SHAP"
+      ],
+      "links": [
+        {
+          "label": "Repo",
+          "display": "niranjananitha/Claim-Processing",
+          "href": "https://github.com/niranjananitha/Claim-Processing"
+        }
+      ],
+      "figures": [
+        {
+          "n": "39",
+          "label": "REST APIs"
+        },
+        {
+          "n": "9",
+          "label": "workflow stages"
+        },
+        {
+          "n": "75",
+          "label": "pytest tests"
+        }
+      ],
+      "missing": [
+        "demo URL",
+        "screenshots",
+        "what I'd do differently"
+      ],
+      "note": "39 APIs, 75 tests, 0 OCR",
+      "role": "Solo. I built the backend, the frontend, the ML model and the tests.",
+      "notYet": [
+        "a demo link",
+        "screenshots",
+        "what I'd do differently",
+        "the names of the 9 workflow stages"
+      ]
+    },
+    {
+      "id": "project-medequip",
+      "name": "AI Powered Medical Equipment Predictive Maintenance",
+      "year": "2026",
+      "kind": "Medical equipment predictive maintenance",
+      "problem": "Predictive maintenance for medical equipment: use telemetry to tell which machines are likely to fail.",
+      "built": [
+        "The XGBoost failure model, built from scratch.",
+        "The FastAPI backend.",
+        "I managed the MySQL database.",
+        "The data covers 12+ telemetry parameters across 20,000+ records.",
+        "Later extended into a hospital equipment platform."
+      ],
+      "role": "Team project for the Cognizant Hackathon 2026. My part was backend and ML engineer.",
+      "result": "The team reached the finals of the Cognizant Hackathon 2026.",
+      "stack": [
+        "XGBoost",
+        "FastAPI",
+        "React",
+        "MySQL"
+      ],
+      "links": [
+        {
+          "label": "Repo",
+          "display": "niranjananitha/Cognizant-Project",
+          "href": "https://github.com/niranjananitha/Cognizant-Project"
+        }
+      ],
+      "figures": [
+        {
+          "n": "12+",
+          "label": "telemetry parameters"
+        },
+        {
+          "n": "20,000+",
+          "label": "records"
+        }
+      ],
+      "missing": [
+        "v2 platform details",
+        "demo URL",
+        "screenshots",
+        "what I'd do differently"
+      ],
+      "notYet": [
+        "v2 platform details",
+        "a demo link",
+        "screenshots",
+        "what I'd do differently"
+      ]
+    },
+    {
+      "id": "project-ai-agent",
+      "name": "AI Automation Agent",
+      "year": "2025",
+      "kind": "Browser automation agent",
+      "built": [
+        "A browser automation agent that uses DeepSeek-R1 and the Gemini API."
+      ],
+      "stack": [
+        "DeepSeek-R1",
+        "Gemini API"
+      ],
+      "links": [
+        {
+          "label": "Repo",
+          "display": "niranjananitha/Ai-Agent",
+          "href": "https://github.com/niranjananitha/Ai-Agent"
+        }
+      ],
+      "figures": [],
+      "missing": [
+        "problem (what it automates)",
+        "my role",
+        "result",
+        "demo URL",
+        "screenshots",
+        "what I'd do differently"
+      ],
+      "notYet": [
+        "what it automates",
+        "my role",
+        "the result",
+        "a demo link",
+        "screenshots",
+        "what I'd do differently"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "name": "MovieMind",
+      "reason": "live link is TODO in FACTS; the project stays off the page until it exists"
+    },
+    {
+      "name": "SafeX capstone",
+      "reason": "my part is TODO in FACTS; the project stays off the page until it is filled in"
+    },
+    {
+      "name": "IEEE paper (Smart Vision-Based Accident Detection and Alert System Using YOLOv8 and Explainable AI)",
+      "reason": "status, venue and co-authors are TODO in FACTS; left out until filled in"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+.hero {
+  padding-top: var(--space-9);
+  padding-bottom: var(--section-pad);
+  background-color: var(--paper);
+  background-image: var(--drafting-grid);
+  background-size: var(--grid-size) var(--grid-size);
+  background-position: -1px -1px;
+}
+@media (min-width: 900px) {
+  .hero {
+    padding-top: var(--space-11);
+  }
+}
+.status {
+  font: var(--fw-medium) var(--step--1) / var(--lh-snug) var(--font-mono);
+  color: var(--ink-2);
+}
+.grid {
+  display: grid;
+  gap: var(--space-8);
+}
+@media (min-width: 900px) {
+  /* H1 spans the full sheet so it wraps in 3 lines; the INID dl starts level
+     with the lede, so the top right is never empty. */
+  .grid {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    column-gap: var(--col-gap);
+    row-gap: var(--space-6);
+    align-items: start;
+  }
+  .head {
+    grid-column: 1 / -1;
+  }
+  .inid {
+    margin-top: var(--space-1);
+  }
+}
+.nowrap {
+  white-space: nowrap;
+}
+.h1 {
+  margin-top: var(--space-8);
+  max-width: 880px; /* 3 lines at 1280px instead of 4 */
+  font-size: var(--text-h1);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-display);
+  letter-spacing: var(--ls-display);
+}
+.lede {
+  margin-top: 0;
+  max-width: var(--measure-lede);
+  font-size: var(--step-1);
+  line-height: var(--lh-snug);
+  color: var(--ink-2);
+}
+.ledeLine {
+  display: block;
+}
+.ledeLine + .ledeLine {
+  margin-top: var(--space-2);
+}
+.proof {
+  margin-top: var(--space-5);
+  max-width: 100%;
+  padding-top: var(--space-3);
+  border-top: var(--bw-rule) solid var(--rule);
+  font: var(--fw-regular) var(--step--1) / var(--lh-body) var(--font-mono);
+  color: var(--ink-2);
+}
+.proofItem {
+  display: block;
+}
+.proofItem > span[aria-hidden] {
+  display: none; /* separator only matters when items share a line */
+}
+.proofItem a {
+  color: var(--ink);
+  text-decoration-color: var(--cobalt);
+}
+.proofItem a:hover {
+  color: var(--cobalt);
+}
+.ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-6);
+}
+.summary {
+  margin-top: var(--space-4);
+  font-size: var(--step-ui);
+  color: var(--ink-2);
+}
+.hint {
+  white-space: nowrap;
+}
+.hint kbd {
+  margin-left: var(--space-1);
+}
+
+/* INID bibliographic dl (pattern 5). Text only: no card, no stats. */
+.inid {
+  border-bottom: var(--bw-rule) solid var(--rule);
+}
+.inidRow {
+  display: grid;
+  grid-template-columns: 3.25rem minmax(0, 1fr);
+  gap: var(--space-1) var(--space-3);
+  padding-block: var(--space-3);
+  border-top: var(--bw-rule) solid var(--rule);
+}
+.term {
+  display: contents;
+}
+.code {
+  grid-row: span 2;
+  font: var(--fw-medium) var(--step--1) / var(--lh-snug) var(--font-mono);
+  color: var(--cobalt);
+}
+.label {
+  font: var(--fw-medium) var(--step--1) / var(--lh-snug) var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-mono-caps);
+  color: var(--muted);
+}
+.value {
+  grid-column: 2;
+  margin: 0;
+  font-size: var(--step-ui);
+  line-height: 1.45;
+  color: var(--ink);
+}
